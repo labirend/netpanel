@@ -13,7 +13,7 @@ Telemetri, harici CDN veya dışa giden hiçbir istek yoktur.
 > English documentation: [README.md](README.md)
 
 <p align="center">
-  <img src="docs/netpanel.gif" alt="NetPanel tanıtımı">
+  <img src="docs/netpanel.gif" alt="NetPanel tanıtımı" width="100%">
 </p>
 
 ## Özellikler

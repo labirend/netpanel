@@ -13,7 +13,7 @@ There is no telemetry, no external CDN, and no outbound network request.
 > Türkçe belge: [README.tr.md](README.tr.md)
 
 <p align="center">
-  <img src="docs/netpanel.gif" alt="NetPanel demo">
+  <img src="docs/netpanel.gif" alt="NetPanel demo" width="100%">
 </p>
 
 ## Features
