@@ -8,6 +8,7 @@ There is no telemetry, no external CDN, and no outbound network request.
 
 [![License: MIT](docs/badges/license-mit.svg)](LICENSE)
 [![Python 3.10+](docs/badges/python-3.10.svg)](https://www.python.org/)
+[![tests](https://github.com/labirend/netpanel/actions/workflows/tests.yml/badge.svg)](https://github.com/labirend/netpanel/actions/workflows/tests.yml)
 
 > Türkçe belge: [README.tr.md](README.tr.md)
 

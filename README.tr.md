@@ -8,6 +8,7 @@ Telemetri, harici CDN veya dışa giden hiçbir istek yoktur.
 
 [![Lisans: MIT](docs/badges/license-mit.svg)](LICENSE)
 [![Python 3.10+](docs/badges/python-3.10.svg)](https://www.python.org/)
+[![tests](https://github.com/labirend/netpanel/actions/workflows/tests.yml/badge.svg)](https://github.com/labirend/netpanel/actions/workflows/tests.yml)
 
 > English documentation: [README.md](README.md)
 
