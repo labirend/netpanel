@@ -1,0 +1,27 @@
+[Unit]
+Description=NetPanel per-app daily traffic collector
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /usr/local/lib/netpanel/netpanel_collector.py --db /var/lib/netpanel/usage.db
+Restart=always
+RestartSec=10
+Nice=10
+IOSchedulingClass=idle
+
+# Hardening: the collector is a root process, keep it contained.
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/var/lib/netpanel
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+
+[Install]
+WantedBy=multi-user.target

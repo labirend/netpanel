@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Local databases / logs
+*.db
+*.sqlite
+*.sqlite3
+usage.db
+*.log
+
+# Environments and editors
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+.DS_Store
+
+# Test / coverage artifacts
+.coverage
+htmlcov/
+.pytest_cache/
